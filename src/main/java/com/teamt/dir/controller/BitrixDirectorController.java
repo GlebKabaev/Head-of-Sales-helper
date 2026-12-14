@@ -39,4 +39,10 @@ public class BitrixDirectorController {
         return aiService.getData(dto);
     }
 
+    @PostMapping("/effective")
+    @Operation(summary = "Получение анализа эффективности сотрудников Битрикс24")
+    public String analyzePerformance(@RequestBody BitrixSendRequestDto request) {
+        return aiService.analyzePerformance(request);
+    }
+
 }
